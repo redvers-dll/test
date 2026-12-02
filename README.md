@@ -128,7 +128,7 @@ Every feature is cleanly organized into **7 workstation categories** plus a **Bu
 | **Toast Alert** | Sends a sleek corner notification popup with custom sender, title, message, color theme (`Lime`, `Cyan`, `Critical Red`), and a live preview before sending. |
 | **Screen Notice** | Displays a centered alert card on the user's screen with an **Acknowledge** button and color themes (`Lime`, `Amber Warning`, `Critical Red`). |
 | **Audio Studio** | Plays built-in alert sounds (*Dual-Tone*, *Office Bell*, *Rising Chime*, *Retro Ping*, *Pulse Alarm*, *Two-Tone Siren*) or any custom `.wav`/`.mp3` URL with volume control. |
-| **IT Voice Intercom** | **Push-to-Talk:** record your microphone and play the message directly on the workstation. **Remote Mic Reply:** record audio from the workstation microphone (`15s-2m`) and play or save the reply in the studio, with microphone device selection. Also supports launching external `DeskSupport.exe` voice calls. |
+| **IT Voice Intercom** | **Push-to-Talk:** record your microphone and play the message directly on the workstation. **Remote Mic Reply:** record audio from the workstation microphone (`15s-2m`) and play or save the reply in the studio, with microphone device selection. |
 
 ### 4. System & Power
 | Feature | What It Does |

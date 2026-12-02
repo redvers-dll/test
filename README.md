@@ -128,7 +128,7 @@ Every feature is cleanly organized into **7 workstation categories** plus a **Bu
 | **Toast Alert** | Sends a sleek corner notification popup with custom sender, title, message, color theme (`Lime`, `Cyan`, `Critical Red`), and a live preview before sending. |
 | **Screen Notice** | Displays a centered alert card on the user's screen with an **Acknowledge** button and color themes (`Lime`, `Amber Warning`, `Critical Red`). |
 | **Audio Studio** | Plays built-in alert sounds (*Dual-Tone*, *Office Bell*, *Rising Chime*, *Retro Ping*, *Pulse Alarm*, *Two-Tone Siren*) or any custom `.wav`/`.mp3` URL with volume control. |
-| **IT Voice Intercom** | **Push-to-Talk:** record your microphone and play the message directly on the workstation. **Consented Mic Reply:** asks the user for permission first (`15s-2m`), records only if they approve, and sends the audio back to you. Also supports launching external `DeskSupport.exe` voice calls. |
+| **IT Voice Intercom** | **Push-to-Talk:** record your microphone and play the message directly on the workstation. **Remote Mic Reply:** record audio from the workstation microphone (`15s-2m`) and play or save the reply in the studio, with microphone device selection. Also supports launching external `DeskSupport.exe` voice calls. |
 
 ### 4. System & Power
 | Feature | What It Does |
@@ -227,7 +227,6 @@ To keep the agent tiny (`~55 KB`), these 11 modules stay on the Badsector server
 
 - **Zero-Trace Cloud Relay:** Because everything routes through **Badsector's private cloud**, there are no direct peer-to-peer connections exposing your personal IP and **no port forwarding** needed on any router.
 - **Per-Cloud Security Tokens:** Every cloud and agent signs its communication with a dedicated cloud secret token, and all downloadable add-on modules and updates verify `SHA-256` checksums before running.
-- **Explicit Consent for Voice Recording:** Requesting a voice reply pops up a clear on-screen approval dialog on the user's computer; recording only begins if they explicitly approve it.
 
 ---
 

@@ -215,6 +215,12 @@ To keep the agent tiny (`~55 KB`), these 11 modules stay on the Badsector server
 
 </details>
 
+<br/>
+
+<div align="center">
+  <img src="bs_remote_prev.png" alt="BS-Remote Studio - Preview" width="100%" />
+</div>
+
 ---
 
 ## Privacy & Safety

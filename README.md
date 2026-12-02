@@ -233,6 +233,16 @@ To keep the agent tiny (`~55 KB`), these 11 modules stay on the Badsector server
 
 <div align="center">
 
+### Want to see BS-Remote Studio in action?
+
+Explore the full **BADSECTOR** suite, live previews, and more tools on our website.
+
+<br/>
+
+[![Explore BS-Remote at badsector.cc](https://img.shields.io/badge/EXPLORE%20FULL%20SUITE%20AT-BADSECTOR.CC-D0FE01?style=for-the-badge&labelColor=0a0a0a&logo=rocket&logoColor=D0FE01)](https://badsector.cc)
+
+<br/><br/>
+
 <sub>&copy; BADSECTOR &bull; <a href="https://badsector.cc">badsector.cc</a> &bull; BS-Remote Studio</sub>
 
 </div>

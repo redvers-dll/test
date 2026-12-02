@@ -25,7 +25,7 @@
 
 <br/>
 
-<img src="https://i.imgur.com/O1hBRPU.gif" alt="BS-Remote Studio - Main Dashboard" width="100%" />
+<img src="bs_remote_demo.gif" alt="BS-Remote Studio - Main Dashboard" width="100%" />
 
 </div>
 
